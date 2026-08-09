@@ -1,0 +1,301 @@
+.contact {
+  position: relative;
+
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+
+  scroll-margin-top: 90px;
+
+  padding: 70px 8%;
+
+  box-sizing: border-box;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 12% 10%,
+      rgba(200, 163, 77, 0.06),
+      transparent 24%
+    ),
+    linear-gradient(
+      180deg,
+      #eef4f8 0%,
+      #e7eef5 100%
+    );
+}
+
+/* ================= CONTAINER ================= */
+
+.container {
+  width: 100%;
+  max-width: 1400px;
+
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+
+  gap: 70px;
+
+  align-items: center;
+}
+
+/* ================= LEFT SIDE ================= */
+
+.subtitle {
+  display: block;
+
+  color: #c8a34d;
+
+  font-size: 0.9rem;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  margin-bottom: 15px;
+}
+
+.title {
+  margin: 0 0 25px;
+
+  color: #0f2748;
+
+  font-size: 2.8rem;
+  line-height: 1.2;
+
+  font-weight: 700;
+}
+
+.description {
+  margin: 0 0 45px;
+
+  color: #64748b;
+
+  font-size: 1.05rem;
+  line-height: 1.9;
+}
+
+/* ================= CONTACT INFO ================= */
+
+.contactItem {
+  display: flex;
+
+  align-items: center;
+
+  gap: 16px;
+
+  margin-bottom: 26px;
+
+  color: #0f2748;
+
+  font-weight: 500;
+}
+
+.contactItem svg {
+  width: 24px;
+  height: 24px;
+
+  flex-shrink: 0;
+
+  color: #c8a34d;
+}
+
+/* ================= FORM ================= */
+
+.form {
+  padding: 48px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 18px;
+
+  border: 1px solid rgba(15, 39, 72, 0.09);
+  border-radius: 20px;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.96) 0%,
+      rgba(248, 250, 252, 0.94) 100%
+    );
+
+  box-shadow:
+    0 22px 55px rgba(15, 39, 72, 0.1);
+}
+
+/* ================= INPUTS ================= */
+
+.form input,
+.form textarea {
+  width: 100%;
+
+  padding: 15px 18px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #d1d9e2;
+  border-radius: 11px;
+
+  background: rgba(255, 255, 255, 0.9);
+
+  color: #0f2748;
+
+  font-size: 1rem;
+  font-family: inherit;
+
+  outline: none;
+
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.form input:focus,
+.form textarea:focus {
+  border-color: #c8a34d;
+
+  box-shadow:
+    0 0 0 4px rgba(200, 163, 77, 0.12);
+}
+
+.form textarea {
+  min-height: 150px;
+
+  resize: vertical;
+}
+
+/* ================= BUTTON ================= */
+
+.form button {
+  padding: 17px 22px;
+
+  border: none;
+  border-radius: 11px;
+
+  background: #c8a34d;
+
+  color: #071a33;
+
+  font-size: 1rem;
+  font-weight: 800;
+
+  letter-spacing: 0.3px;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 10px 24px rgba(200, 163, 77, 0.22);
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.form button:hover {
+  transform: translateY(-3px);
+
+  background: #d7b55d;
+
+  box-shadow:
+    0 16px 32px rgba(200, 163, 77, 0.28);
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1000px) {
+  .contact {
+    min-height: auto;
+
+    padding: 80px 6%;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+
+    gap: 50px;
+  }
+
+  .title {
+    font-size: 2.3rem;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 700px) {
+  .contact {
+    padding: 65px 22px;
+  }
+
+  .title {
+    font-size: 2.1rem;
+  }
+
+  .description {
+    font-size: 0.95rem;
+    line-height: 1.7;
+
+    margin-bottom: 35px;
+  }
+
+  .form {
+    padding: 30px 22px;
+  }
+
+  .form textarea {
+    min-height: 135px;
+  }
+}
+/* ================= FORM STATUS ================= */
+
+.form button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.successMessage {
+  margin: 4px 0 0;
+
+  padding: 13px 16px;
+
+  border: 1px solid rgba(34, 197, 94, 0.22);
+  border-radius: 10px;
+
+  background: rgba(34, 197, 94, 0.08);
+
+  color: #166534;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  line-height: 1.5;
+
+  text-align: center;
+}
+
+.errorMessage {
+  margin: 4px 0 0;
+
+  padding: 13px 16px;
+
+  border: 1px solid rgba(220, 38, 38, 0.2);
+  border-radius: 10px;
+
+  background: rgba(220, 38, 38, 0.07);
+
+  color: #991b1b;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  line-height: 1.5;
+
+  text-align: center;
+}

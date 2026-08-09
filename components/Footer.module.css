@@ -1,0 +1,802 @@
+.footer {
+  position: relative;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at top,
+      rgba(18, 57, 99, 0.35),
+      transparent 45%
+    ),
+    linear-gradient(
+      180deg,
+      #04101f 0%,
+      #071a33 45%,
+      #0b2748 100%
+    );
+
+  color: #fff;
+}
+
+/* ================= BACKGROUND ================= */
+
+.overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.02),
+      transparent
+    );
+
+  pointer-events: none;
+}
+
+.glow {
+  position: absolute;
+
+  width: 760px;
+  height: 760px;
+
+  top: -380px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  border-radius: 50%;
+
+  background: rgba(200, 163, 77, 0.06);
+
+  filter: blur(120px);
+
+  pointer-events: none;
+}
+
+/* ================= CONTAINER ================= */
+
+.container {
+  position: relative;
+  z-index: 2;
+
+  width: 92%;
+  max-width: 1500px;
+
+  margin: 0 auto;
+
+  padding: 42px 0 24px;
+}
+
+/* ================= BRAND ================= */
+
+.brandSection {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+.logo {
+  width: 430px;
+  height: auto;
+
+  margin: 0 auto -60px;
+}
+
+.title {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-size: 40px;
+  line-height: 1.18;
+
+  font-weight: 700;
+
+  text-align: center;
+}
+
+.subtitle {
+  margin-top: 10px;
+
+  color: #d9b85c;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  text-transform: uppercase;
+
+  letter-spacing: 2px;
+
+  text-align: center;
+}
+
+/* ================= DIVIDER ================= */
+
+.separator {
+  width: 100%;
+  max-width: 1240px;
+
+  height: 1px;
+
+  margin: 30px auto 36px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(200, 163, 77, 0.9),
+      transparent
+    );
+}
+
+/* ================= COLUMNS ================= */
+
+.columns {
+  width: 100%;
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 70px;
+
+  align-items: start;
+}
+
+/* ================= INDIVIDUAL COLUMN ================= */
+
+.column {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+
+  text-align: center;
+}
+
+.column h3 {
+  position: relative;
+
+  margin: 0 0 25px;
+
+  padding-bottom: 14px;
+
+  color: #c8a34d;
+
+  font-size: 21px;
+  font-weight: 700;
+
+  letter-spacing: 0.6px;
+
+  text-align: center;
+}
+
+.column h3::after {
+  content: "";
+
+  position: absolute;
+
+  left: 50%;
+  bottom: 0;
+
+  transform: translateX(-50%);
+
+  width: 60px;
+  height: 2px;
+
+  background: #c8a34d;
+}
+
+/* ================= COLUMN CONTENT ================= */
+
+.columnContent {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+
+  margin: 0 auto;
+}
+
+/* ================= SERVICE AREA ================= */
+
+.serviceArea {
+  width: 255px;
+
+  display: flex;
+
+  align-items: flex-start;
+  justify-content: flex-start;
+
+  gap: 13px;
+
+  margin: 0 auto 19px;
+
+  text-align: left;
+}
+
+.mapIcon {
+  width: 44px;
+  height: 44px;
+
+  flex: 0 0 44px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(200, 163, 77, 0.25);
+
+  border-radius: 12px;
+
+  background: rgba(200, 163, 77, 0.12);
+
+  color: #c8a34d;
+}
+
+.serviceAreaText {
+  display: flex;
+  flex-direction: column;
+
+  gap: 5px;
+
+  text-align: left;
+}
+
+.serviceAreaText strong {
+  color: #ffffff;
+
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.serviceAreaText span {
+  color: #b9c6d6;
+
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* ================= COUNTIES ================= */
+
+.counties {
+  width: 180px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 7px;
+
+  margin: 0 auto;
+
+  text-align: left;
+}
+
+.county {
+  min-height: 34px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: flex-start;
+
+  gap: 11px;
+
+  color: #dbe5f0;
+
+  font-size: 14px;
+}
+
+.county svg {
+  width: 18px;
+
+  flex: 0 0 18px;
+
+  color: #c8a34d;
+}
+
+/* ================= FOUNDERS ================= */
+
+.foundersIntro {
+  width: fit-content;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  margin: 0 auto 18px;
+
+  color: #b9c6d6;
+
+  font-size: 13px;
+}
+
+.foundersIntro svg {
+  color: #c8a34d;
+}
+
+.founder {
+  width: 220px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: flex-start;
+
+  gap: 6px;
+
+  margin: 0 auto 16px;
+
+  text-align: left;
+}
+
+.founderName {
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: flex-start;
+
+  gap: 8px;
+
+  color: #ffffff;
+}
+
+.founderName svg {
+  width: 17px;
+
+  flex: 0 0 17px;
+
+  color: #c8a34d;
+}
+
+.founderName strong {
+  color: #ffffff;
+
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.founder a {
+  width: 100%;
+
+  min-height: 29px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: flex-start;
+
+  gap: 10px;
+
+  color: #dbe5f0;
+
+  font-size: 14px;
+
+  text-decoration: none;
+
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.email {
+  width: 220px;
+
+  min-height: 29px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: flex-start;
+
+  gap: 10px;
+
+  margin: 0 auto;
+
+  color: #dbe5f0;
+
+  font-size: 14px;
+
+  text-decoration: none;
+
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.founder a:hover,
+.email:hover {
+  color: #c8a34d;
+
+  transform: translateX(4px);
+}
+
+.founder a svg,
+.email svg {
+  width: 17px;
+
+  flex: 0 0 17px;
+
+  color: #c8a34d;
+}
+
+/* ================= SOCIAL ================= */
+
+.socialIntro {
+  width: fit-content;
+
+  margin: 0 auto 16px;
+
+  color: #b9c6d6;
+
+  font-size: 13px;
+
+  text-align: center;
+}
+
+.socialLinks {
+  width: 135px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 5px;
+
+  margin: 0 auto;
+
+  text-align: left;
+}
+
+.socialLinks a {
+  width: 100%;
+
+  min-height: 34px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: flex-start;
+
+  gap: 12px;
+
+  color: #dbe5f0;
+
+  font-size: 14px;
+
+  text-decoration: none;
+
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.socialLinks a:hover {
+  color: #c8a34d;
+
+  transform: translateX(5px);
+}
+
+.socialLinks svg {
+  width: 18px;
+  height: 18px;
+
+  flex: 0 0 18px;
+
+  color: #c8a34d;
+}
+
+/* ================= COPYRIGHT ================= */
+
+.bottom {
+  width: 100%;
+  max-width: 1240px;
+
+  margin: 36px auto 0;
+
+  padding-top: 22px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+  text-align: center;
+}
+
+.bottom p {
+  margin: 0;
+
+  color: #94a3b8;
+
+  font-size: 13px;
+
+  letter-spacing: 0.5px;
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 992px) {
+
+  .container {
+    width: 92%;
+
+    padding: 40px 0 24px;
+  }
+
+  .logo {
+    width: 330px;
+
+    margin-bottom: -12px;
+  }
+
+  .title {
+    font-size: 32px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+  }
+
+  .separator {
+    margin: 26px auto 30px;
+  }
+
+  .columns {
+    grid-template-columns: 1fr;
+
+    gap: 46px;
+  }
+
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+
+  .container {
+    width: 92%;
+
+    padding: 32px 0 20px;
+  }
+
+  .logo {
+    width: 250px;
+
+    margin-bottom: -8px;
+  }
+
+  .title {
+    font-size: 25px;
+
+    line-height: 1.25;
+  }
+
+  .subtitle {
+    font-size: 12px;
+
+    line-height: 1.7;
+
+    letter-spacing: 1.5px;
+  }
+
+  .separator {
+    margin: 22px auto 26px;
+  }
+
+  .columns {
+    gap: 36px;
+  }
+
+  .column h3 {
+    font-size: 19px;
+  }
+
+  .serviceArea {
+    width: 245px;
+  }
+
+  .founder,
+  .email {
+    width: 215px;
+  }
+
+  .serviceAreaText strong,
+  .founderName strong {
+    font-size: 14px;
+  }
+
+  .serviceAreaText span,
+  .foundersIntro,
+  .socialIntro,
+  .county,
+  .founder a,
+  .email,
+  .socialLinks a {
+    font-size: 13px;
+  }
+
+  .bottom {
+    margin-top: 26px;
+
+    padding-top: 18px;
+  }
+
+  .bottom p {
+    font-size: 12px;
+  }
+
+}
+
+/* ================= LARGE SCREENS ================= */
+
+@media (min-width: 1600px) {
+
+  .container {
+    max-width: 1650px;
+  }
+
+  .columns {
+    max-width: 1250px;
+    gap: 85px;
+  }
+
+  .logo {
+    width: 470px;
+  }
+
+  .title {
+    font-size: 44px;
+  }
+
+  .subtitle {
+    font-size: 15px;
+  }
+
+  .column h3 {
+    font-size: 22px;
+  }
+}
+
+
+/* =================================================
+   AJUSTE FINO — BLOQUES SUPERIORES
+   ================================================= */
+
+/* South Florida + descripción */
+.serviceArea {
+  transform: translateX(0px);
+}
+
+/* Aveltor Group Leadership */
+.foundersIntro {
+  transform: translateX(-2px);
+}
+
+/* Connect With Aveltor Group */
+.socialIntro {
+  transform: translateX(-3px);
+}
+
+
+/* =================================================
+   AJUSTE FINO — CONTENIDO DE ABAJO
+   ================================================= */
+
+/* Miami-Dade / Broward / Palm Beach */
+.counties {
+  transform: translateX(30px);
+}
+
+/* Yoanys + Jovel + teléfonos */
+.founder {
+  transform: translateX(35px);
+}
+
+/* Correo */
+.email {
+  transform: translateX(5px);
+}
+
+/* Facebook / Instagram / LinkedIn / TikTok */
+.socialLinks {
+  transform: translateX(16px);
+}
+
+
+/* ================= TABLET RESET ================= */
+
+@media (max-width: 992px) {
+
+  .serviceArea,
+  .counties,
+  .foundersIntro,
+  .founder,
+  .email,
+  .socialIntro,
+  .socialLinks {
+    transform: none;
+  }
+}
+
+/* =================================================
+   AJUSTE FINAL SOLO PARA MÓVIL
+================================================= */
+
+@media (max-width: 768px) {
+
+  /* Service Area */
+  .serviceArea {
+    transform: translateX(0);
+  }
+
+  .counties {
+    width: fit-content;
+    min-width: 150px;
+    margin-left: auto;
+    margin-right: auto;
+    transform: translateX(25);
+  }
+
+
+  /* Founders */
+
+  .foundersIntro {
+    transform: translateX(0);
+  }
+
+  .founder {
+    width: fit-content;
+    min-width: 195px;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    transform: translateX(32px);
+  }
+
+  .founderName {
+    width: auto;
+  }
+
+  .email {
+    width: fit-content;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    transform: translateX(-4px);
+  }
+
+
+  /* Follow Us */
+
+  .socialIntro {
+    transform: translateX(0);
+  }
+
+  .socialLinks {
+    width: fit-content;
+    min-width: 125px;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    transform: translateX(15px);
+  }
+
+}

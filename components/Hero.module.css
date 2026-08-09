@@ -1,0 +1,217 @@
+.hero{
+  position:relative;
+  width:100%;
+  min-height:calc(100vh + 25px);
+
+  display:flex;
+  align-items:flex-start;
+  justify-content:center;
+
+  overflow:hidden;
+
+  background-image:url("/Fondo-Hero.png");
+  background-size:cover;
+  background-position:center center;
+  background-repeat:no-repeat;
+}
+
+/* ================= OVERLAY ================= */
+
+.overlay{
+  position:absolute;
+  inset:0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3,14,28,.88) 0%,
+      rgba(5,24,46,.72) 38%,
+      rgba(8,37,70,.45) 65%,
+      rgba(8,37,70,.18) 100%
+    );
+
+  z-index:1;
+}
+
+/* ================= CONTENT ================= */
+
+.content{
+
+  position:relative;
+
+  z-index:2;
+
+  width:100%;
+
+  max-width:1450px;
+
+  margin:0 auto;
+
+  padding-top:70px;
+
+  padding-left:70px;
+
+  padding-right:70px;
+
+}
+
+.textBox{
+
+  max-width:720px;
+
+}
+
+/* ================= LOGO ================= */
+
+.logo{
+
+  width:500px;
+
+  height:auto;
+
+  margin-bottom:-40px;
+
+  filter:
+    drop-shadow(0 12px 28px rgba(0,0,0,.45));
+
+}
+
+/* ================= TITLE ================= */
+
+.title{
+
+  margin:0;
+
+  color:#ffffff;
+
+  font-size:66px;
+
+  line-height:1.08;
+
+  font-weight:800;
+
+  letter-spacing:-1px;
+
+  text-shadow:
+    0 10px 35px rgba(0,0,0,.45);
+
+}
+
+/* ================= SUBTITLE ================= */
+
+.subtitle{
+
+  margin-top:28px;
+
+  max-width:620px;
+
+  color:#d7e2ee;
+
+  font-size:22px;
+
+  line-height:1.8;
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width:1200px){
+
+.content{
+  padding-top:110px;
+  padding-left:50px;
+  padding-right:50px;
+}
+
+.logo{
+  width:360px;
+}
+
+.title{
+  font-size:56px;
+}
+
+.subtitle{
+  font-size:20px;
+}
+
+}
+
+@media (max-width:992px){
+
+.hero{
+  background-position:65% center;
+}
+
+.content{
+  padding-top:100px;
+  padding-left:35px;
+  padding-right:35px;
+  display:flex;
+  justify-content:center;
+}
+
+.textBox{
+  max-width:700px;
+  text-align:center;
+}
+
+.logo{
+  width:300px;
+  margin:0 auto 24px;
+  display:block;
+}
+
+.title{
+  font-size:46px;
+  line-height:1.15;
+}
+
+.subtitle{
+  font-size:19px;
+  margin-left:auto;
+  margin-right:auto;
+}
+
+}
+
+@media (max-width:768px){
+
+  .hero{
+    min-height:100vh;
+    background-position:72% center;
+  }
+
+  .content{
+    padding-top:90px;
+    padding-left:24px;
+    padding-right:24px;
+  }
+
+  .textBox{
+    width:100%;
+    max-width:390px;
+    margin:0 auto;
+    text-align:center;
+  }
+
+  .logo{
+    width:220px;
+    margin:0 auto 34px;
+    display:block;
+  }
+
+  .title{
+    font-size:34px;
+    line-height:1.16;
+    letter-spacing:0;
+  }
+
+  .subtitle{
+    max-width:340px;
+    margin:24px auto 0;
+    font-size:16px;
+    line-height:1.6;
+  }
+
+}
