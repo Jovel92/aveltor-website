@@ -96,8 +96,8 @@ export default function Investors() {
             </p>
           </div>
 
-          <a href="#contact" className={styles.button}>
-            Become an Investor
+          <a href="/investor-presentation" className={styles.button}>
+            View Investor Presentation
             <ArrowRight size={18} />
           </a>
         </div>
