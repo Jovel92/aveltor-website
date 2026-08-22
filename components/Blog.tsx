@@ -14,6 +14,7 @@ const posts = [
     description:
       "A disciplined acquisition process starts with understanding the property, the market, renovation costs, and the potential for long-term value creation.",
     icon: ChartNoAxesCombined,
+    href: "/blog/how-we-evaluate-a-real-estate-investment-opportunity",
   },
   {
     category: "RENOVATION",
@@ -21,6 +22,7 @@ const posts = [
     description:
       "Successful renovations require more than cosmetic improvements. Budget control, project planning, and the right contractors can directly affect the outcome of a project.",
     icon: Hammer,
+    href: "/blog/renovation-strategy-fix-and-flip",
   },
   {
     category: "SOUTH FLORIDA",
@@ -28,6 +30,7 @@ const posts = [
     description:
       "Location, demand, neighborhood conditions, property fundamentals, and exit strategy all play an important role when evaluating opportunities across South Florida.",
     icon: Building2,
+    href: "/blog/what-we-look-for-in-south-florida-real-estate-markets",
   },
 ];
 
@@ -35,7 +38,6 @@ export default function Blog() {
   return (
     <section id="blog" className={styles.blog}>
       <div className={styles.container}>
-
         <div className={styles.heading}>
           <span className={styles.eyebrow}>
             INSIGHTS & RESOURCES
@@ -73,7 +75,7 @@ export default function Blog() {
 
                 <p>{post.description}</p>
 
-                <a href="#" className={styles.readMore}>
+                <a href={post.href} className={styles.readMore}>
                   Read More
                   <ArrowRight size={17} />
                 </a>
@@ -100,7 +102,6 @@ export default function Blog() {
             <ArrowRight size={18} />
           </a>
         </div>
-
       </div>
     </section>
   );

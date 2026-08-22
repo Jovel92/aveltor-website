@@ -13,6 +13,7 @@ const services = [
     title: "Fix & Flip",
     description:
       "We acquire, renovate, and reposition undervalued properties with a disciplined approach focused on creating value.",
+    href: "/fix-and-flip",
   },
   {
     icon: <Building2 size={24} strokeWidth={1.8} />,
@@ -20,6 +21,7 @@ const services = [
     title: "Rental Properties",
     description:
       "We identify quality rental opportunities designed to generate stable income and support long-term appreciation.",
+    href: "/rental-properties",
   },
   {
     icon: <Handshake size={24} strokeWidth={1.8} />,
@@ -27,6 +29,7 @@ const services = [
     title: "Investor Partnerships",
     description:
       "We partner with investors through carefully selected real estate opportunities built around transparency and long-term value.",
+    href: "/investor-presentation",
   },
 ];
 
@@ -69,21 +72,12 @@ export default function Services() {
 
               <p>{service.description}</p>
 
-              <a href="#contact" className={styles.learn}>
+              <a href={service.href} className={styles.learn}>
                 <span>Learn More</span>
                 <ArrowRight size={17} strokeWidth={2} />
               </a>
             </article>
           ))}
-        </div>
-
-        {/* ================= CTA ================= */}
-
-        <div className={styles.bottom}>
-          <a href="#contact" className={styles.button}>
-            Explore Our Services
-            <ArrowRight size={18} strokeWidth={2.2} />
-          </a>
         </div>
       </div>
     </section>

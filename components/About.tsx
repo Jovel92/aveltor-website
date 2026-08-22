@@ -97,7 +97,7 @@ export default function About() {
           </div>
 
           {/* BOTÓN */}
-          <a href="#services" className={styles.button}>
+          <a href="/our-approach" className={styles.button}>
             Explore Our Approach
             <span>→</span>
           </a>

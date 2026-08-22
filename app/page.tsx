@@ -14,15 +14,14 @@ export default function Home() {
     <>
       <Header />
       <Hero />
-      <Services />
       <About />
+      <Services />
       <FeaturedProperties />
       <WhyInvest />
       <Investors />
       <Blog />
       <Contact />
       <Footer />
-    
     </>
   );
 }
