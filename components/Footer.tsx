@@ -110,34 +110,42 @@ export default function Footer() {
               <div className={styles.founder}>
                 <div className={styles.founderName}>
                   <UserRound size={17} />
-                  <strong>Yoanys Alvarez</strong>
+                  <strong>Jovel Acosta</strong>
                 </div>
-
-                <a href="tel:+17863252355">
-                  <Phone size={17} />
-                  <span>(786) 325-2355</span>
-                </a>
               </div>
 
               <div className={styles.founder}>
                 <div className={styles.founderName}>
                   <UserRound size={17} />
-                  <strong>Jovel Acosta</strong>
+                  <strong>Yoanys Alvarez</strong>
                 </div>
-
-                <a href="tel:+17863254091">
-                  <Phone size={17} />
-                  <span>(786) 325-4091</span>
-                </a>
               </div>
 
-              <a
-                href="mailto:connect@aveltorgroup.com"
-                className={styles.email}
+              {/* ================= GENERAL COMPANY CONTACT ================= */}
+
+              <div
+                style={{
+                  marginTop: "16px",
+                  display: "flex",
+                  flexDirection: "column",
+                  gap: "2px",
+                }}
               >
-                <Mail size={17} />
-                <span>connect@aveltorgroup.com</span>
-              </a>
+                <div className={styles.founder}>
+                  <a href="tel:+17863252355">
+                    <Phone size={17} />
+                    <span>(786) 325-2355</span>
+                  </a>
+                </div>
+
+                <a
+                  href="mailto:connect@aveltorgroup.com"
+                  className={styles.email}
+                >
+                  <Mail size={17} />
+                  <span>connect@aveltorgroup.com</span>
+                </a>
+              </div>
 
             </div>
           </div>
