@@ -8,6 +8,26 @@ export default function InvestorPresentationPage() {
         padding: "40px 20px",
       }}
     >
+      <style>{`
+        .presentation-desktop {
+          display: block;
+        }
+
+        .presentation-mobile {
+          display: none;
+        }
+
+        @media (max-width: 768px) {
+          .presentation-desktop {
+            display: none;
+          }
+
+          .presentation-mobile {
+            display: block;
+          }
+        }
+      `}</style>
+
       <div
         style={{
           maxWidth: "1200px",
@@ -54,24 +74,93 @@ export default function InvestorPresentationPage() {
           </p>
         </div>
 
-        {/* INVESTOR PRESENTATION */}
-        <div
-          style={{
-            background: "#ffffff",
-            borderRadius: "14px",
-            overflow: "hidden",
-            boxShadow: "0 20px 50px rgba(0,0,0,0.35)",
-          }}
-        >
-          <iframe
-            src="/documents/aveltor-investor-presentation.pdf"
-            title="Aveltor Group Investor Presentation"
+        {/* DESKTOP PRESENTATION */}
+        <div className="presentation-desktop">
+          <div
             style={{
-              width: "100%",
-              height: "85vh",
-              border: "none",
+              background: "#ffffff",
+              borderRadius: "14px",
+              overflow: "hidden",
+              boxShadow: "0 20px 50px rgba(0,0,0,0.35)",
             }}
-          />
+          >
+            <iframe
+              src="/documents/aveltor-investor-presentation.pdf"
+              title="Aveltor Group Investor Presentation"
+              style={{
+                width: "100%",
+                height: "85vh",
+                border: "none",
+              }}
+            />
+          </div>
+        </div>
+
+        {/* MOBILE PRESENTATION */}
+        <div className="presentation-mobile">
+          <div
+            style={{
+              background: "#111827",
+              border: "1px solid rgba(212, 175, 55, 0.25)",
+              borderRadius: "16px",
+              padding: "32px 20px",
+              textAlign: "center",
+              boxShadow: "0 20px 50px rgba(0,0,0,0.25)",
+            }}
+          >
+            <p
+              style={{
+                color: "#d4af37",
+                fontWeight: 700,
+                letterSpacing: "0.12em",
+                fontSize: "13px",
+                marginBottom: "12px",
+              }}
+            >
+              INVESTOR PRESENTATION
+            </p>
+
+            <h2
+              style={{
+                fontSize: "1.7rem",
+                marginBottom: "14px",
+              }}
+            >
+              View Our Full Presentation
+            </h2>
+
+            <p
+              style={{
+                color: "#cbd5e1",
+                lineHeight: 1.7,
+                marginBottom: "24px",
+              }}
+            >
+              Open the complete Aveltor Group investor presentation optimized
+              for your mobile device.
+            </p>
+
+            <a
+              href="/documents/aveltor-investor-presentation.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                width: "100%",
+                maxWidth: "320px",
+                background: "#d4af37",
+                color: "#0b1220",
+                padding: "15px 24px",
+                borderRadius: "10px",
+                fontWeight: 700,
+                textDecoration: "none",
+              }}
+            >
+              View Full Presentation →
+            </a>
+          </div>
         </div>
 
         {/* INVESTOR CTA */}
