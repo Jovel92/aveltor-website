@@ -34,7 +34,6 @@ export default function Footer() {
             width={460}
             height={115}
             className={styles.logo}
-            priority
           />
 
           <h2 className={styles.title}>
