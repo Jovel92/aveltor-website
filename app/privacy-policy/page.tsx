@@ -9,7 +9,6 @@ export default function LegalPage() {
       <article style={{ maxWidth: 850, margin: "0 auto", lineHeight: 1.8 }}>
         <Link href="/" style={{ textDecoration: "underline" }}>← Back to Aveltor Group</Link>
         <h1 style={{ fontSize: "clamp(2rem, 5vw, 3rem)", fontWeight: 700, margin: "24px 0" }}>Privacy Policy</h1>
-        <p style={{ color: "#475569" }}>Draft for legal review — not effective.</p>
         <section style={{ marginTop: 24 }}><h2 style={{ fontSize: "1.3rem", fontWeight: 700 }}>Scope</h2><p>This policy describes how Aveltor Group LLC handles information submitted through its website.</p></section>
         <section style={{ marginTop: 24 }}><h2 style={{ fontSize: "1.3rem", fontWeight: 700 }}>Information collected</h2><p>Our contact form requests your name, email address, optional phone number and message. Please do not submit financial account details, identification numbers or other sensitive information.</p></section>
         <section style={{ marginTop: 24 }}><h2 style={{ fontSize: "1.3rem", fontWeight: 700 }}>Use and service providers</h2><p>We use submitted information to respond to inquiries and communicate about potential business relationships. The website uses Resend to deliver contact inquiries to our company email. Hosting and email providers may process technical and delivery information in providing their services.</p></section>
