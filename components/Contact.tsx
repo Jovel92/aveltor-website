@@ -83,7 +83,7 @@ export default function Contact() {
 
           <div className={styles.contactItem}>
             <Phone size={22} />
-            <span>786-325-2355</span>
+            <span>Coming Soon</span>
           </div>
         </div>
 
