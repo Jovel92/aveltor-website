@@ -9,7 +9,6 @@ export default function LegalPage() {
       <article style={{ maxWidth: 850, margin: "0 auto", lineHeight: 1.8 }}>
         <Link href="/" style={{ textDecoration: "underline" }}>← Back to Aveltor Group</Link>
         <h1 style={{ fontSize: "clamp(2rem, 5vw, 3rem)", fontWeight: 700, margin: "24px 0" }}>Terms of Use</h1>
-        <p style={{ color: "#475569" }}>Draft for legal review — not effective.</p>
         <section style={{ marginTop: 24 }}><h2 style={{ fontSize: "1.3rem", fontWeight: 700 }}>Website purpose</h2><p>This website provides general information about Aveltor Group LLC and its real estate business. It does not establish a partnership, advisory relationship or investment agreement.</p></section>
         <section style={{ marginTop: 24 }}><h2 style={{ fontSize: "1.3rem", fontWeight: 700 }}>Acceptable use</h2><p>Do not misuse the website, submit unlawful or misleading content, interfere with its operation or attempt unauthorized access.</p></section>
         <section style={{ marginTop: 24 }}><h2 style={{ fontSize: "1.3rem", fontWeight: 700 }}>Content</h2><p>Website materials are provided for informational purposes. Property images identified as illustrative do not represent current company projects or available offerings. Third-party materials remain subject to their respective owners’ rights.</p></section>
