@@ -13,6 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  other: {
+    "business-profile-verification": "-wdxaRx5esFXisMDpdQjwnrLphHl6LuHYx_hx08y3GA",
+  },
   metadataBase: new URL("https://www.aveltorgroup.com"),
   title: "Aveltor Group | South Florida Real Estate Investments",
   description: "Aveltor Group LLC focuses on real estate investment, property renovation and investor partnerships across Miami-Dade, Broward and Palm Beach counties.",
