@@ -39,7 +39,7 @@ export default function FeaturedProperties() {
                   width={700}
                   height={900}
                   className={styles.image}
-                  priority={index === 0}
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 />
               </div>
             </div>
