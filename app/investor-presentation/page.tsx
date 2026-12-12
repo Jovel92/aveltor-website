@@ -1,3 +1,7 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = { title: "Investor Presentation | Aveltor Group", description: "Explore Aveltor Group’s South Florida real estate investment strategy.", alternates: { canonical: "/investor-presentation" } };
+
 export default function InvestorPresentationPage() {
   return (
     <main
@@ -87,6 +91,7 @@ export default function InvestorPresentationPage() {
             <iframe
               src="/documents/aveltor-investor-presentation.pdf"
               title="Aveltor Group Investor Presentation"
+              loading="lazy"
               style={{
                 width: "100%",
                 height: "85vh",

@@ -26,7 +26,7 @@ export default function FeaturedProperties() {
         </span>
 
         <h2 className={styles.title}>
-          Discover Our Latest Investment Opportunities
+          Discover Our Real Estate Investment Focus
         </h2>
 
         <div className={styles.grid}>
@@ -39,12 +39,16 @@ export default function FeaturedProperties() {
                   width={700}
                   height={900}
                   className={styles.image}
-                  priority={index === 0}
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 />
               </div>
             </div>
           ))}
         </div>
+
+        <p style={{ textAlign: "center", marginTop: "24px", color: "#475569", fontSize: "0.9rem" }}>
+          Illustrative properties representing our investment focus. These are not current Aveltor Group projects or available investment offerings.
+        </p>
 
       </div>
     </section>

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import {
   MapPin,
   Mail,
@@ -33,7 +34,6 @@ export default function Footer() {
             width={460}
             height={115}
             className={styles.logo}
-            priority
           />
 
           <h2 className={styles.title}>
@@ -203,6 +203,11 @@ export default function Footer() {
 
         <div className={styles.bottom}>
           <p>© 2026 Aveltor Group. All Rights Reserved.</p>
+          <nav aria-label="Legal" style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "12px 24px", marginTop: "12px", fontSize: "13px", color: "#dbe5f0" }}>
+            <Link href="/privacy-policy">Privacy Policy</Link>
+            <Link href="/terms-of-use">Terms of Use</Link>
+            <Link href="/investment-disclaimer">Investment Disclaimer</Link>
+          </nav>
         </div>
 
       </div>
