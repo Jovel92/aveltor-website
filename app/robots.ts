@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://aveltorgroup.com/sitemap.xml",
+    sitemap: "https://www.aveltorgroup.com/sitemap.xml",
   };
 }
