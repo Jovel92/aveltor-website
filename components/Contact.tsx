@@ -29,6 +29,7 @@ export default function Contact() {
       email: formData.get("email"),
       phone: formData.get("phone"),
       message: formData.get("message"),
+      website: formData.get("website"),
     };
 
     try {
@@ -95,6 +96,9 @@ export default function Contact() {
             type="text"
             name="name"
             placeholder="Full Name"
+            aria-label="Full Name"
+            autoComplete="name"
+            maxLength={100}
             required
           />
 
@@ -102,6 +106,9 @@ export default function Contact() {
             type="email"
             name="email"
             placeholder="Email Address"
+            aria-label="Email Address"
+            autoComplete="email"
+            maxLength={254}
             required
           />
 
@@ -109,15 +116,22 @@ export default function Contact() {
             type="tel"
             name="phone"
             placeholder="Phone Number"
+            aria-label="Phone Number (optional)"
+            autoComplete="tel"
+            maxLength={40}
           />
 
           <textarea
             name="message"
             placeholder="Tell us about your investment goals..."
+            aria-label="Message"
+            maxLength={5000}
             rows={6}
             required
           ></textarea>
 
+          <div hidden aria-hidden="true"><input name="website" tabIndex={-1} autoComplete="off" /></div>
+          <p style={{ fontSize: "0.85rem" }}>We use your information to respond to your inquiry. See our <a href="/privacy-policy" style={{ textDecoration: "underline" }}>Privacy Policy</a>.</p>
           <button
             type="submit"
             disabled={status === "sending"}
@@ -128,13 +142,13 @@ export default function Contact() {
           </button>
 
           {status === "success" && (
-            <p className={styles.successMessage}>
+            <p role="status" className={styles.successMessage}>
               Thank you! Your message has been sent successfully.
             </p>
           )}
 
           {status === "error" && (
-            <p className={styles.errorMessage}>
+            <p role="alert" className={styles.errorMessage}>
               Something went wrong. Please try again or contact us directly
               at connect@aveltorgroup.com.
             </p>
