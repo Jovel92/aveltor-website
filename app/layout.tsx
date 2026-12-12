@@ -13,8 +13,15 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Aveltor Group | Real Estate Investments",
-  description: "Aveltor Group is a real estate investment company focused on strategic opportunities, property transformation, and long-term value creation.",
+  metadataBase: new URL("https://www.aveltorgroup.com"),
+  title: "Aveltor Group | South Florida Real Estate Investments",
+  description: "Aveltor Group LLC focuses on real estate investment, property renovation and investor partnerships across Miami-Dade, Broward and Palm Beach counties.",
+  openGraph: {
+    type: "website", siteName: "Aveltor Group", locale: "en_US",
+    title: "Aveltor Group | South Florida Real Estate Investments",
+    description: "Strategic property transformation and long-term value creation in South Florida.",
+  },
+  twitter: { card: "summary", title: "Aveltor Group | South Florida Real Estate Investments", description: "Strategic property transformation and long-term value creation in South Florida." },
 };
 
 export default function RootLayout({
