@@ -26,6 +26,7 @@ export default function Header() {
         type="button"
         aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
         aria-expanded={menuOpen}
+        aria-controls="main-navigation"
         onClick={() => setMenuOpen((current) => !current)}
       >
         {menuOpen ? (
@@ -36,6 +37,8 @@ export default function Header() {
       </button>
 
       <nav
+        id="main-navigation"
+        aria-label="Main navigation"
         className={`${styles.nav} ${
           menuOpen ? styles.navOpen : ""
         }`}
