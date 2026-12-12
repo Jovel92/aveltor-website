@@ -15,6 +15,7 @@ export const metadata: Metadata = { alternates: { canonical: "/" }, openGraph: {
 export default function Home() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", name: "Aveltor Group LLC", url: "https://www.aveltorgroup.com/", email: "connect@aveltorgroup.com", logo: "https://www.aveltorgroup.com/Logo-Hero.png", areaServed: ["Miami-Dade County", "Broward County", "Palm Beach County"] }).replace(/</g, "\\u003c") }} />
       <Header />
       <Hero />
       <About />
