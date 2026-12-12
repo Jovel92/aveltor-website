@@ -132,10 +132,10 @@ export default function Footer() {
                 }}
               >
                 <div className={styles.founder}>
-                  <a href="tel:+17863252355">
+                  <div className={styles.founderName} style={{ minHeight: "29px", gap: "10px", color: "#dbe5f0", fontSize: "14px" }}>
                     <Phone size={17} />
-                    <span>(786) 325-2355</span>
-                  </a>
+                    <span>Coming Soon</span>
+                  </div>
                 </div>
 
                 <a
