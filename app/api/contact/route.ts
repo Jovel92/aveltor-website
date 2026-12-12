@@ -1,6 +1,22 @@
 import { Resend } from "resend";
 import { NextResponse } from "next/server";
 
+// Best-effort per-instance throttling; not a distributed rate limiter.
+const attempts = new Map<string, { count: number; expires: number }>();
+function allowAttempt(key: string) {
+  const now = Date.now();
+  for (const [id, entry] of attempts) if (entry.expires <= now) attempts.delete(id);
+  const entry = attempts.get(key);
+  if (entry) {
+    if (entry.count >= 5) return false;
+    entry.count++;
+    return true;
+  }
+  if (attempts.size >= 5000) return false;
+  attempts.set(key, { count: 1, expires: now + 600000 });
+  return true;
+}
+
 const invalid = () => NextResponse.json({ error: "Invalid contact information." }, { status: 400 });
 
 export async function POST(request: Request) {
@@ -27,6 +43,11 @@ export async function POST(request: Request) {
     if (typeof body.name !== "string" || typeof body.email !== "string" || typeof body.message !== "string" || (body.phone != null && typeof body.phone !== "string")) return invalid();
     const name = body.name.trim(), email = body.email.trim(), message = body.message.trim(), phone = (body.phone ?? "").trim();
     if (!name || name.length > 100 || /[\r\n]/.test(name) || email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !message || message.length > 5000 || phone.length > 40 || /[\r\n]/.test(phone)) return invalid();
+    // Vercel supplies this header at its edge. Fall back to email outside Vercel.
+    const ip = process.env.VERCEL ? request.headers.get("x-vercel-forwarded-for")?.split(",")[0]?.trim() : null;
+    if (!allowAttempt(ip ? "ip:" + ip : "email:" + email.toLowerCase())) {
+      return NextResponse.json({ error: "Too many requests. Please try again later." }, { status: 429, headers: { "Retry-After": "600" } });
+    }
     const resend = new Resend(process.env.RESEND_API_KEY);
     const { error } = await resend.emails.send({
       from: "Aveltor Group Website <website@aveltorgroup.com>",
