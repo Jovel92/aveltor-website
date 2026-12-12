@@ -13,6 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  other: {
+    "business-profile-verification": "-wdxaRx5esFXisMDpdQjwnrLphHl6LuHYx_hx08y3GA",
+  },
   title: "Aveltor Group | Real Estate Investments",
   description: "Aveltor Group is a real estate investment company focused on strategic opportunities, property transformation, and long-term value creation.",
 };
