@@ -47,6 +47,11 @@ export default function Contact() {
 
       setStatus("success");
       form.reset();
+      try {
+        if (localStorage.getItem("aveltor-analytics-consent-v1") === "accepted") {
+          (window as Window & { gtag?: (...args: unknown[]) => void }).gtag?.("event", "generate_lead");
+        }
+      } catch { /* Analytics must not affect successful contact submissions. */ }
     } catch (error) {
       console.error(error);
       setStatus("error");
