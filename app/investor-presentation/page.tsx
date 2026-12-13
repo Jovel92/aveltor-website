@@ -111,6 +111,7 @@ export default function InvestorPresentationPage() {
 
         {/* MOBILE PRESENTATION */}
         <div className="presentation-mobile">
+          <a href="/" style={{ display: "inline-block", color: "#f5d78c", fontWeight: 700, marginBottom: "20px", textDecoration: "none" }}>← Back to Website</a>
           <div
             style={{
               background: "#111827",
@@ -155,8 +156,6 @@ export default function InvestorPresentationPage() {
 
             <a
               href="/documents/aveltor-investor-presentation.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
               style={{
                 display: "inline-flex",
                 alignItems: "center",
