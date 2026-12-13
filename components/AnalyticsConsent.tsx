@@ -27,6 +27,7 @@ export default function AnalyticsConsent() {
     if (document.getElementById("aveltor-ga")) return;
     w.dataLayer = w.dataLayer || [];
     w.gtag = function () { w.dataLayer!.push(arguments); };
+    w.gtag("consent", "default", { analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
     w.gtag("js", new Date());
     w.gtag("config", measurementId, { allow_google_signals: false, allow_ad_personalization_signals: false });
     const script = document.createElement("script");
@@ -39,6 +40,7 @@ export default function AnalyticsConsent() {
   function choose(next: Choice) {
     const w = window as unknown as AnalyticsWindow;
     w["ga-disable-" + measurementId] = next === "rejected";
+    if (next === "rejected") w.gtag?.("consent", "update", { analytics_storage: "denied" });
     try { localStorage.setItem(key, next); } catch {}
     if (next === "rejected") {
       for (const item of document.cookie.split(";")) {
@@ -64,7 +66,7 @@ export default function AnalyticsConsent() {
       <p style={{ fontSize: 14, lineHeight: 1.6 }}>We use optional analytics cookies to understand website usage and improve your experience. You can accept or reject analytics and change your choice at any time. <a href="/privacy-policy" style={{ color: "#D4AF37", textDecoration: "underline" }}>Privacy Policy</a>.</p>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 10, marginTop: 16 }}>
         <button type="button" onClick={() => choose("accepted")} style={{ ...button, background: "#D4AF37", color: "#0B192C" }}>Accept Analytics</button>
-        <button type="button" onClick={() => choose("rejected")} style={{ ...button, background: "#0B192C", color: "#fff" }}>Reject Analytics</button>
+        <button type="button" onClick={() => choose("rejected")} style={{ ...button, background: "#D4AF37", color: "#0B192C" }}>Reject Analytics</button>
       </div>
     </section>}
   </>;
