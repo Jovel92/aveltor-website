@@ -411,3 +411,4 @@
     gap: 15px;
   }
 }
+@media (max-width: 850px) { .about { background: #eef4f8; } .card { background: #fff; } .card p, .intro, .description { color: #39495c; } }
