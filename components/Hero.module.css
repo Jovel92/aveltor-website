@@ -262,3 +262,9 @@
 @media (max-width: 768px) {
   .content { padding-top: 100px; padding-bottom: 36px; }
 }
+
+/* Mobile hero fills the visible viewport without clipping content. */
+@media (max-width: 768px) {
+  .hero { min-height: 100vh; min-height: 100svh; align-items: center; }
+  .content { padding-top: 100px; padding-bottom: 36px; }
+}
