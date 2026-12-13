@@ -102,43 +102,55 @@ export default function Contact() {
           className={styles.form}
           onSubmit={handleSubmit}
         >
-          <input
+          <div className={styles.field}>
+            <label htmlFor="contact-name">Full Name *</label>
+            <input
             type="text"
-            name="name"
+            name="name" id="contact-name"
             placeholder="Full Name"
             aria-label="Full Name"
             autoComplete="name"
             maxLength={100}
             required
           />
+          </div>
 
-          <input
+          <div className={styles.field}>
+            <label htmlFor="contact-email">Email Address *</label>
+            <input
             type="email"
-            name="email"
+            name="email" id="contact-email"
             placeholder="Email Address"
             aria-label="Email Address"
             autoComplete="email"
             maxLength={254}
             required
           />
+          </div>
 
-          <input
+          <div className={styles.field}>
+            <label htmlFor="contact-phone">Phone Number (optional)</label>
+            <input
             type="tel"
-            name="phone"
+            name="phone" id="contact-phone"
             placeholder="Phone Number"
             aria-label="Phone Number (optional)"
             autoComplete="tel"
             maxLength={40}
           />
+          </div>
 
-          <textarea
-            name="message"
+          <div className={styles.field}>
+            <label htmlFor="contact-message">Message *</label>
+            <textarea
+            name="message" id="contact-message"
             placeholder="Tell us about your investment goals..."
             aria-label="Message"
             maxLength={5000}
             rows={6}
             required
           ></textarea>
+          </div>
 
           <div hidden aria-hidden="true"><input name="website" tabIndex={-1} autoComplete="off" /></div>
           <p style={{ fontSize: "0.85rem" }}>We use your information to respond to your inquiry. See our <a href="/privacy-policy" style={{ textDecoration: "underline" }}>Privacy Policy</a>.</p>
