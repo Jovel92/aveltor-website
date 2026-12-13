@@ -154,7 +154,9 @@ export default function InvestorPresentationPage() {
             </p>
 
             <a
-              href="/investor-presentation/view"
+              href="/documents/aveltor-investor-presentation.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               style={{
                 display: "inline-flex",
                 alignItems: "center",
