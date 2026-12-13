@@ -104,60 +104,60 @@ export default function Contact() {
         >
           <div className={styles.field}>
             <label htmlFor="contact-name">Full Name *</label>
-            <label className={styles.field}>Full Name *
+
           <input
             type="text"
             name="name" id="contact-name"
-            placeholder="Full Name"
+
             aria-label="Full Name"
             autoComplete="name"
             maxLength={100}
             required
           />
-          </label>
+
           </div>
 
           <div className={styles.field}>
             <label htmlFor="contact-email">Email Address *</label>
-            <label className={styles.field}>Email Address *
+
           <input
             type="email"
             name="email" id="contact-email"
-            placeholder="Email Address"
+
             aria-label="Email Address"
             autoComplete="email"
             maxLength={254}
             required
           />
-          </label>
+
           </div>
 
           <div className={styles.field}>
             <label htmlFor="contact-phone">Phone Number (optional)</label>
-            <label className={styles.field}>Phone Number (optional)
+
           <input
             type="tel"
             name="phone" id="contact-phone"
-            placeholder="Phone Number"
+
             aria-label="Phone Number (optional)"
             autoComplete="tel"
             maxLength={40}
           />
-          </label>
+
           </div>
 
           <div className={styles.field}>
             <label htmlFor="contact-message">Message *</label>
-            <label className={styles.field}>Message *
+
           <textarea
             name="message" id="contact-message"
-            placeholder="Tell us about your investment goals..."
+
             aria-label="Message"
             maxLength={5000}
             rows={6}
             required
           ></textarea>
-          </label>
+
           </div>
 
           <div hidden aria-hidden="true"><input name="website" tabIndex={-1} autoComplete="off" /></div>
