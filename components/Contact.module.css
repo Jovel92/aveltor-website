@@ -313,3 +313,6 @@
 .field { display: grid; gap: 7px; min-width: 0; }
 .field label { color: #0f2748; font-size: 14px; font-weight: 700; }
 @media (max-width: 1000px) { .contact, .info { background: #eef4f8; color: #0f2748; } .contactItem { color: #0f2748; } .description { color: #39495c; } }
+
+.field { display: flex; flex-direction: column; gap: 7px; color: #0f2748; font-size: 14px; font-weight: 600; }
+@media (max-width: 1000px) { .contact { background: #eef4f8; } .info { background: #eef4f8; color: #0f2748; } .contactItem { color: #0f2748; } .description { color: #37475b; } }
