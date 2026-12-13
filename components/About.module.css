@@ -412,3 +412,5 @@
   }
 }
 @media (max-width: 850px) { .about { background: #eef4f8; } .card { background: #fff; } .card p, .intro, .description { color: #39495c; } }
+
+@media (max-width: 850px) { .card { background: #ffffff; } .card p { color: #37475b; } .card h3 { color: #172b49; } }
