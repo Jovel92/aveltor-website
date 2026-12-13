@@ -21,7 +21,8 @@
 
   overflow: hidden;
 
-  background:
+  background-color: #eef4f8;
+  background-image:
     radial-gradient(
       circle at 12% 10%,
       rgba(200, 163, 77, 0.06),
@@ -63,7 +64,7 @@
 
   margin-bottom: 12px;
 
-  color: #b89238;
+  color: #795719;
 
   font-size: 12px;
   font-weight: 800;

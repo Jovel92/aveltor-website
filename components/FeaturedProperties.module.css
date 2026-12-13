@@ -1,7 +1,8 @@
 .properties {
   padding: 110px 6%;
 
-  background:
+  background-color: #eef4f8;
+  background-image:
     radial-gradient(
       circle at 12% 10%,
       rgba(200, 163, 77, 0.06),
@@ -97,3 +98,15 @@ gap:30px;
 }
 
 }
+
+/* Display only the photograph; locations and labels are accessible HTML. */
+.card { background: #071a33; color: #fff; border: 1px solid #c8a34d; cursor: default; }
+.imageWrapper { aspect-ratio: 1000 / 475; }
+.image { width: 100%; height: auto; aspect-ratio: 5 / 4; }
+.cardContent { padding: 22px; line-height: 1.6; }
+.exampleLabel { color: #f5d78c; font-weight: 700; font-size: .8rem; text-transform: uppercase; letter-spacing: 1px; }
+.cardContent h3 { font-size: 1.35rem; font-weight: 700; margin: 7px 0; }
+.price { color: #f5d78c; font-weight: 700; margin: 8px 0; }
+.disclaimer { text-align: center; margin: 24px auto 0; padding: 14px; max-width: 900px; color: #0f2748; background: #fff; border: 1px solid #c8a34d; border-radius: 10px; font-size: 1rem; line-height: 1.6; font-weight: 600; }
+@media (max-width: 768px) { .title { margin-bottom: 30px; } }
+

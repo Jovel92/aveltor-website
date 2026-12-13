@@ -15,7 +15,9 @@
       #0b2748 100%
     );
 
+  background-color: #071a33;
   color: #fff;
+  isolation: isolate;
 }
 
 /* ================= BACKGROUND ================= */
@@ -799,4 +801,21 @@
     transform: translateX(15px);
   }
 
+}
+
+/* Keep footer readable on narrow screens and without gradients. */
+.logo { max-width: 100%; }
+.email span { overflow-wrap: anywhere; min-width: 0; }
+@media (max-width: 768px) {
+  .footer { background: #071a33; }
+  .overlay, .glow { display: none; }
+  .logo { margin: 0 auto; }
+  .column { min-width: 0; }
+  .serviceArea, .founder, .email, .counties, .socialLinks {
+    max-width: 100%;
+    min-width: 0;
+    transform: none;
+  }
+  .founder, .email { width: min(100%, 235px); }
+  .bottom p { color: #dbe5f0; }
 }

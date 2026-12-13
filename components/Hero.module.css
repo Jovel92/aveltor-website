@@ -215,3 +215,44 @@
   }
 
 }
+
+/* Use the existing wordmark and readable live text for the full motto. */
+.hero { background-color: #071a33; }
+.logoBlock { width: min(100%, 500px); margin-bottom: 24px; }
+.logo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2.75 / 1;
+  object-fit: cover;
+  object-position: center;
+  margin: 0;
+}
+.brandMotto {
+  color: #f5d78c;
+  font-size: clamp(10px, 1.15vw, 13px);
+  line-height: 1.5;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+}
+.market {
+  margin: 18px 0 0;
+  color: #f5d78c;
+  font-size: 20px;
+  line-height: 1.5;
+  font-weight: 700;
+}
+.subtitle { margin-top: 16px; }
+@media (max-width: 992px) {
+  .logoBlock { width: min(100%, 360px); margin: 0 auto 24px; }
+}
+@media (max-width: 768px) {
+  .hero { min-height: auto; }
+  .content { padding: 84px 20px 36px; }
+  .logoBlock { width: min(100%, 250px); margin: 0 auto 14px; }
+  .title { font-size: clamp(26px, 7.4vw, 34px); }
+  .market { margin-top: 12px; font-size: 16px; }
+  .subtitle { margin-top: 12px; }
+}

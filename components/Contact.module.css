@@ -14,7 +14,8 @@
   box-sizing: border-box;
   overflow: hidden;
 
-  background:
+  background-color: #eef4f8;
+  background-image:
     radial-gradient(
       circle at 12% 10%,
       rgba(200, 163, 77, 0.06),
@@ -299,3 +300,12 @@
 
   text-align: center;
 }
+
+/* Keep icons and contact details above decorative backgrounds. */
+.contact { isolation: isolate; }
+.container { position: relative; z-index: 1; min-width: 0; }
+.info, .form { min-width: 0; }
+.subtitle { color: #795719; }
+.contactItem svg { flex: 0 0 24px; stroke: #916c20; fill: none; }
+.contactItem span { min-width: 0; overflow-wrap: anywhere; }
+

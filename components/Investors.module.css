@@ -14,7 +14,8 @@
 
   overflow: hidden;
 
-  background:
+  background-color: #eef4f8;
+  background-image:
     radial-gradient(
       circle at 86% 14%,
       rgba(200, 163, 77, 0.08),
@@ -52,7 +53,7 @@
 
   margin-bottom: 13px;
 
-  color: #b89238;
+  color: #795719;
 
   font-size: 12px;
   font-weight: 800;
@@ -414,3 +415,8 @@
     width: 100%;
   }
 }
+
+/* Reserve room for the gold numbered markers so they never overlap headings. */
+.steps { padding-top: 31px; }
+.steps::before { top: 62px; pointer-events: none; }
+.number { color: #071a33; }
