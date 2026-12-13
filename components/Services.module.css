@@ -426,3 +426,5 @@
   }
 }
 @media (max-width: 1050px) { .services { isolation: isolate; background: #eef4f8; color: #0f2748; } .container { position: relative; z-index: 1; } .heading { background: #eef4f8; color: #0f2748; } .title { color: #0f2748; } .subtitle { color: #39495c; } }
+
+@media (max-width: 1050px) { .services { background: #eef4f8; isolation: isolate; } .heading { background: #eef4f8; color: #0f2748; } .subtitle { color: #37475b; } }
