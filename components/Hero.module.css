@@ -223,8 +223,8 @@
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 2.75 / 1;
-  object-fit: cover;
+  aspect-ratio: auto;
+  object-fit: contain;
   object-position: center;
   margin: 0;
 }
@@ -255,4 +255,10 @@
   .title { font-size: clamp(26px, 7.4vw, 34px); }
   .market { margin-top: 12px; font-size: 16px; }
   .subtitle { margin-top: 12px; }
+}
+
+/* Keep the full brand image below the fixed navigation. */
+.content { padding-top: 120px; padding-bottom: 48px; }
+@media (max-width: 768px) {
+  .content { padding-top: 100px; padding-bottom: 36px; }
 }
