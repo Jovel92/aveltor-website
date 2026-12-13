@@ -86,6 +86,11 @@ export default function Contact() {
             <Phone size={22} />
             <span>Coming Soon</span>
           </div>
+
+          <a href="https://chatgpt.com/b/aveltor-group-llc" target="_blank" rel="noopener noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: "10px", padding: "14px 20px", border: "1px solid #c8a34d", borderRadius: "11px", background: "#0f2748", color: "#f5d78c", fontWeight: 700, textDecoration: "none", maxWidth: "100%", boxSizing: "border-box" }}>
+            Chat with our AI Assistant ↗
+          </a>
+          <p style={{ color: "#64748b", fontSize: "0.95rem", lineHeight: 1.6, marginTop: "12px" }}>Learn more about Aveltor Group, our real estate strategies, and potential partnerships.</p>
         </div>
 
         <form
