@@ -78,6 +78,14 @@ export default function InvestorPresentationPage() {
           </p>
         </div>
 
+        <div style={{ textAlign: "center", marginBottom: "24px" }}>
+          <a href="/documents/aveltor-investor-presentation.pdf"
+            download="aveltor-investor-presentation.pdf"
+            style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", background: "#d4af37", color: "#0b1220", padding: "14px 24px", borderRadius: "10px", fontWeight: 700, textDecoration: "none", maxWidth: "100%", boxSizing: "border-box" }}>
+            Download Investor Presentation (PDF) ↓
+          </a>
+        </div>
+
         {/* DESKTOP PRESENTATION */}
         <div className="presentation-desktop">
           <div
