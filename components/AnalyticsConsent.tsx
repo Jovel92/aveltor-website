@@ -61,7 +61,7 @@ export default function AnalyticsConsent() {
   const button = { padding: "8px 12px", border: "1px solid #D4AF37", borderRadius: 6, cursor: "pointer", fontWeight: 600 } as const;
   return <>
     <button type="button" onClick={() => setOpen(true)} style={{ alignSelf: "center", margin: "12px", color: "#0B192C", background: "#fff", textDecoration: "underline", fontSize: 13 }}>Cookie Preferences</button>
-    {open && <section aria-label="Analytics cookie preferences" style={{ position: "fixed", bottom: "max(8px, env(safe-area-inset-bottom))", left: 8, right: 8, maxWidth: 640, margin: "auto", zIndex: 9999, background: "#0B192C", color: "#fff", border: "1px solid #D4AF37", borderRadius: 12, padding: 12, maxHeight: "40dvh", overflowY: "auto", boxShadow: "0 8px 32px #0005" }}>
+    {open && <section aria-label="Analytics cookie preferences" style={{ position: "sticky", bottom: 0, width: "calc(100% - 16px)", maxWidth: 640, margin: "8px auto", zIndex: 9999, background: "#0B192C", color: "#fff", border: "1px solid #D4AF37", borderRadius: 12, padding: 12, boxSizing: "border-box", maxHeight: "40dvh", overflowY: "auto", boxShadow: "0 8px 32px #0005" }}>
       <h2 style={{ fontSize: 16, fontWeight: 700, marginBottom: 4 }}>Your privacy choices</h2>
       <p style={{ fontSize: 13, lineHeight: 1.4 }}>Optional analytics cookies help us improve the website. Accept or reject them and change your choice anytime. <a href="/privacy-policy" style={{ color: "#D4AF37", textDecoration: "underline" }}>Privacy Policy</a>.</p>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginTop: 8 }}>
